@@ -6,6 +6,8 @@ updates:
       interval: monthly
       time: "04:00"
       timezone: Europe/Berlin
+    assignees:
+      - klein0r
     groups:
       github-actions:
         patterns:
@@ -17,6 +19,8 @@ updates:
       time: "04:00"
       timezone: Europe/Berlin
     open-pull-requests-limit: 20
+    assignees:
+      - klein0r
     versioning-strategy: increase
     cooldown:
       default-days: 7
