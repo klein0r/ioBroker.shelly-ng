@@ -26,7 +26,7 @@
   "dependencies": {
     "@iobroker/adapter-core": "^3.5.0",
     "@network-utils/tcp-ping": "^1.2.3",
-    "aedes": "^1.2.0",
+    "aedes": "^2.1.0",
     "axios": "^1.22.0"
   },
   "devDependencies": {
