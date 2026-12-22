@@ -18,6 +18,8 @@ updates:
       timezone: Europe/Berlin
     open-pull-requests-limit: 20
     versioning-strategy: increase
+    cooldown:
+      default-days: 7
     groups:
       development-dependencies:
         dependency-type: "development"
